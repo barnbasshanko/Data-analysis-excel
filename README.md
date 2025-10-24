@@ -60,13 +60,17 @@ This dashboard helps coffee shop owners make data-driven decisions, optimize sto
 ## Key Performance Indicators (KPIs)  
 - Total Sales  
 - Average Order Value  
-- Total Transactions  
+- Total Transactions
+
 - Sales Growth  
 
 
 
 ### File Information  
-- Coffee_Shop_Dashboard.xlsx – The main Excel file  
+- Coffee_Shop_Dashboard.xlsx – The main Excel file
+
+  [Coffee Shop Sales_analysis.xlsx](https://github.com/user-attachments/files/23135128/Coffee.Shop.Sales_analysis.xlsx)
+
 - README.md – Project description  
 
 
